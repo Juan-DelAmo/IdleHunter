@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=3 format=3 uid="uid://6d4opk2r47po"]
+
+[ext_resource type="Texture2D" uid="uid://dy56y72eawuex" path="res://icon.svg" id="1_s8qfu"]
+[ext_resource type="Script" uid="uid://cqmud5te6sah3" path="res://Scripts/data/ItemData.gd" id="1_w15xt"]
+
+[resource]
+script = ExtResource("1_w15xt")
+id = &"ranamagon_fang"
+display_name = "Colmillo de ranamagon"
+description = "TODO"
+sell_value = 30
+icon = ExtResource("1_s8qfu")
+metadata/_custom_type_script = "uid://cqmud5te6sah3"

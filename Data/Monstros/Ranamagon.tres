@@ -1,0 +1,111 @@
+[gd_resource type="Resource" script_class="MonsterData" load_steps=15 format=3 uid="uid://dui82rsf3nuhd"]
+
+[ext_resource type="Script" uid="uid://cvodo5r8ucbn6" path="res://Scripts/data/MonsterDropData.gd" id="1_g3ae2"]
+[ext_resource type="Script" uid="uid://c8cgs64suhps7" path="res://Scripts/data/monster_part_data.gd" id="1_hqp8f"]
+[ext_resource type="Resource" uid="uid://cydvpeukvhmyj" path="res://Data/Items/Partes_monstruo/ranamagon_scale.tres" id="2_154a4"]
+[ext_resource type="Resource" uid="uid://ef8vf75pse2r" path="res://Data/Items/Partes_monstruo/ranamagon_hide.tres" id="3_a0hfu"]
+[ext_resource type="Resource" uid="uid://6d4opk2r47po" path="res://Data/Items/Partes_monstruo/ranamagon_fang.tres" id="4_dayhh"]
+[ext_resource type="Script" uid="uid://cliolqno0ruhp" path="res://Scripts/data/monster_data.gd" id="6_qkibe"]
+
+[sub_resource type="Resource" id="Resource_fnojy"]
+script = ExtResource("1_g3ae2")
+item = ExtResource("2_154a4")
+weight = 0.4
+max_quantity = 3
+metadata/_custom_type_script = "uid://cvodo5r8ucbn6"
+
+[sub_resource type="Resource" id="Resource_uqnr2"]
+script = ExtResource("1_g3ae2")
+item = ExtResource("3_a0hfu")
+weight = 0.4
+max_quantity = 2
+metadata/_custom_type_script = "uid://cvodo5r8ucbn6"
+
+[sub_resource type="Resource" id="Resource_1300y"]
+script = ExtResource("1_g3ae2")
+item = ExtResource("4_dayhh")
+weight = 0.1
+max_quantity = 2
+metadata/_custom_type_script = "uid://cvodo5r8ucbn6"
+
+[sub_resource type="Resource" id="Resource_jrtxu"]
+script = ExtResource("1_hqp8f")
+id = &"head"
+display_name = "Head"
+is_weak_spot = true
+hp_ratio = 0.9
+base_hit_chance = 0.3
+damage_multipliers = {
+"arrow": 0.9,
+"blunt": 1.5,
+"cut": 1.2,
+"shot": 1.0
+}
+metadata/_custom_type_script = "uid://c8cgs64suhps7"
+
+[sub_resource type="Resource" id="Resource_gu4pi"]
+script = ExtResource("1_hqp8f")
+id = &"front_legs"
+display_name = "Front legs"
+hp_ratio = 0.4
+damage_multipliers = {
+"arrow": 0.9,
+"blunt": 0.9,
+"cut": 1.1,
+"shot": 0.8
+}
+metadata/_custom_type_script = "uid://c8cgs64suhps7"
+
+[sub_resource type="Resource" id="Resource_53u7e"]
+script = ExtResource("1_hqp8f")
+id = &"rear_legs"
+display_name = "Rear legs"
+hp_ratio = 0.6
+damage_multipliers = {
+"arrow": 0.8,
+"blunt": 0.8,
+"cut": 0.8,
+"shot": 0.8
+}
+metadata/_custom_type_script = "uid://c8cgs64suhps7"
+
+[sub_resource type="Resource" id="Resource_g3ae2"]
+script = ExtResource("1_hqp8f")
+id = &"butt"
+display_name = "Butt"
+is_weak_spot = true
+hp_ratio = 0.4
+damage_multipliers = {
+"arrow": 0.7,
+"blunt": 1.1,
+"cut": 1.2,
+"shot": 0.7
+}
+metadata/_custom_type_script = "uid://c8cgs64suhps7"
+
+[sub_resource type="Resource" id="Resource_154a4"]
+script = ExtResource("1_hqp8f")
+id = &"back"
+display_name = "Back"
+hp_ratio = 0.6
+damage_multipliers = {
+"arrow": 0.8,
+"blunt": 1.0,
+"cut": 0.9,
+"shot": 1.2
+}
+metadata/_custom_type_script = "uid://c8cgs64suhps7"
+
+[resource]
+script = ExtResource("6_qkibe")
+id = &"ranamagon"
+display_name = "Ranamagon"
+description = "TODO"
+base_hp = 300
+base_attack = 25
+base_defense = 15
+element = 1
+element_weaknesses = Array[int]([2, 3])
+parts = Array[ExtResource("1_hqp8f")]([SubResource("Resource_jrtxu"), SubResource("Resource_gu4pi"), SubResource("Resource_53u7e"), SubResource("Resource_g3ae2"), SubResource("Resource_154a4")])
+drop_table = Array[ExtResource("1_g3ae2")]([SubResource("Resource_fnojy"), SubResource("Resource_uqnr2"), SubResource("Resource_1300y")])
+metadata/_custom_type_script = "uid://cliolqno0ruhp"

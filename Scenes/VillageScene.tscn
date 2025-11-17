@@ -1,0 +1,72 @@
+[gd_scene load_steps=2 format=3 uid="uid://k5lfndi3iem3"]
+
+[ext_resource type="Script" uid="uid://ri7eafy4siuc" path="res://Scripts/Escenas/VillageScene.gd" id="1_5f8xr"]
+
+[node name="VillageScene" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_5f8xr")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 0
+offset_right = 1153.0
+offset_bottom = 649.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="TopRow" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="FiltroMonstruoLabel" type="Label" parent="MarginContainer/VBoxContainer/TopRow"]
+layout_mode = 2
+text = "Filtrar por monstruo:"
+
+[node name="MonsterFilter" type="OptionButton" parent="MarginContainer/VBoxContainer/TopRow"]
+layout_mode = 2
+
+[node name="MiddleRow" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="MissionsScroll" type="ScrollContainer" parent="MarginContainer/VBoxContainer/MiddleRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MissionsList" type="VBoxContainer" parent="MarginContainer/VBoxContainer/MiddleRow/MissionsScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="DetailPanel" type="VBoxContainer" parent="MarginContainer/VBoxContainer/MiddleRow"]
+layout_mode = 2
+
+[node name="MissionTitle" type="Label" parent="MarginContainer/VBoxContainer/MiddleRow/DetailPanel"]
+layout_mode = 2
+
+[node name="MissionMonster" type="Label" parent="MarginContainer/VBoxContainer/MiddleRow/DetailPanel"]
+layout_mode = 2
+
+[node name="MissionRank" type="Label" parent="MarginContainer/VBoxContainer/MiddleRow/DetailPanel"]
+layout_mode = 2
+
+[node name="MissionRewards" type="Label" parent="MarginContainer/VBoxContainer/MiddleRow/DetailPanel"]
+layout_mode = 2
+
+[node name="AddToQueueButton" type="Button" parent="MarginContainer/VBoxContainer/MiddleRow/DetailPanel"]
+layout_mode = 2
+text = "Añadir a la cola"
+
+[node name="BottomRow" type="HBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="StartHuntButton" type="Button" parent="MarginContainer/VBoxContainer/BottomRow"]
+layout_mode = 2
+text = "Comenzar expedición"
+
+[node name="QueueInfoLabel" type="Label" parent="MarginContainer/VBoxContainer/BottomRow"]
+layout_mode = 2
+
+[node name="InventoryButton" type="Button" parent="MarginContainer/VBoxContainer/BottomRow"]
+layout_mode = 2
+text = "Inventario"

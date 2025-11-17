@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="WeaponData" load_steps=2 format=3 uid="uid://bwbjqtpmlo8hk"]
+
+[ext_resource type="Script" uid="uid://e80ll7oirqwp" path="res://Scripts/data/weapon_data.gd" id="1_crb3b"]
+
+[resource]
+script = ExtResource("1_crb3b")
+name = "Espada_normal"
+attack_interval = 1.0
+metadata/_custom_type_script = "uid://e80ll7oirqwp"

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="HuntMissionData" load_steps=3 format=3 uid="uid://djp5req3eie4y"]
+
+[ext_resource type="Resource" uid="uid://dui82rsf3nuhd" path="res://Data/Monstros/Ranamagon.tres" id="1_v55e6"]
+[ext_resource type="Script" uid="uid://b4l5xo7y0kj28" path="res://Scripts/data/HuntMissionData.gd" id="2_mlkkr"]
+
+[resource]
+script = ExtResource("2_mlkkr")
+id = &"ranamagon_3"
+display_name = "PERO VAYA RANAMAGON MAS LOCO"
+description = "Esto va a ser dificil..."
+monster = ExtResource("1_v55e6")
+min_hunter_rank = 2
+hp_multiplier = 2.0
+attack_multiplier = 1.5
+rewards_multiplier = 2.5
+base_money_reward = 400
+metadata/_custom_type_script = "uid://b4l5xo7y0kj28"

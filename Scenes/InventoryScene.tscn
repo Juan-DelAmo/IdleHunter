@@ -1,0 +1,111 @@
+[gd_scene load_steps=2 format=3 uid="uid://cmiq4tx5o1lq1"]
+
+[ext_resource type="Script" uid="uid://bj0gvqxyuoaui" path="res://Scripts/Escenas/InventoryScene.gd" id="1_yejmb"]
+
+[node name="InventoryScene" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_yejmb")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+layout_mode = 0
+offset_right = 1153.0
+offset_bottom = 647.0
+
+[node name="VBoxContainer" type="HBoxContainer" parent="MarginContainer"]
+layout_mode = 2
+
+[node name="LeftPanel" type="VBoxContainer" parent="MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="BoxBackground" type="Panel" parent="MarginContainer/VBoxContainer/LeftPanel"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ItemsGrid" type="GridContainer" parent="MarginContainer/VBoxContainer/LeftPanel/BoxBackground"]
+layout_mode = 0
+offset_top = -4.0
+offset_right = 40.0
+offset_bottom = -4.0
+columns = 8
+
+[node name="RightPanel" type="VBoxContainer" parent="MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(230, 0)
+layout_mode = 2
+
+[node name="ItemNameLabel" type="Label" parent="MarginContainer/VBoxContainer/RightPanel"]
+layout_mode = 2
+text = "Nombre"
+
+[node name="ItemIcon" type="TextureRect" parent="MarginContainer/VBoxContainer/RightPanel"]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+
+[node name="ItemDescriptionLabel" type="Label" parent="MarginContainer/VBoxContainer/RightPanel"]
+layout_mode = 2
+text = "Descripcion"
+
+[node name="ItemOwnedLabel" type="Label" parent="MarginContainer/VBoxContainer/RightPanel"]
+layout_mode = 2
+text = "Cantidad"
+
+[node name="ItemValueLabel" type="Label" parent="MarginContainer/VBoxContainer/RightPanel"]
+layout_mode = 2
+text = "Valor de venta"
+
+[node name="SellButton" type="Button" parent="MarginContainer/VBoxContainer/RightPanel"]
+layout_mode = 2
+text = "Vender"
+
+[node name="MoneyLabel" type="Label" parent="MarginContainer/VBoxContainer/RightPanel"]
+layout_mode = 2
+text = "Dinero: 0"
+
+[node name="Spacer" type="Control" parent="MarginContainer/VBoxContainer/RightPanel"]
+custom_minimum_size = Vector2(0, 10)
+layout_mode = 2
+
+[node name="BackButton" type="Button" parent="MarginContainer/VBoxContainer/RightPanel"]
+layout_mode = 2
+focus_mode = 0
+text = "Volver a la villa"
+
+[node name="SellDialog" type="AcceptDialog" parent="."]
+oversampling_override = 1.0
+size = Vector2i(180, 170)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="SellDialog"]
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 172.0
+offset_bottom = 121.0
+
+[node name="SellInfoLabel" type="Label" parent="SellDialog/VBoxContainer"]
+layout_mode = 2
+
+[node name="SellSlider" type="HSlider" parent="SellDialog/VBoxContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="SellDialog/VBoxContainer"]
+layout_mode = 2
+
+[node name="OneButton" type="Button" parent="SellDialog/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "1"
+
+[node name="MaxButton" type="Button" parent="SellDialog/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "MAX"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="SellDialog/VBoxContainer"]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="SellDialog/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+text = "Cantidad:"
+
+[node name="SellSpin" type="SpinBox" parent="SellDialog/VBoxContainer/HBoxContainer2"]
+layout_mode = 2

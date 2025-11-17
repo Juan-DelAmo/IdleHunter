@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="HuntMissionData" load_steps=3 format=3 uid="uid://cqruc05gi1wqi"]
+
+[ext_resource type="Script" uid="uid://b4l5xo7y0kj28" path="res://Scripts/data/HuntMissionData.gd" id="1_1g0nk"]
+[ext_resource type="Resource" uid="uid://dui82rsf3nuhd" path="res://Data/Monstros/Ranamagon.tres" id="1_wy8v5"]
+
+[resource]
+script = ExtResource("1_1g0nk")
+id = &"ranamagon_1"
+display_name = "Caza al Ranamagon"
+description = "Ranamagon normalito"
+monster = ExtResource("1_wy8v5")
+hp_multiplier = 0.8
+attack_multiplier = 0.8
+rewards_multiplier = 0.8
+base_money_reward = 50
+metadata/_custom_type_script = "uid://b4l5xo7y0kj28"

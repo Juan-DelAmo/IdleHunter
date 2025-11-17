@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3 uid="uid://hlwsk5thxkdt"]
+
+[ext_resource type="Script" uid="uid://phik82rovvis" path="res://Scripts/GameState.gd" id="1_fx2sx"]
+[ext_resource type="Resource" uid="uid://b8a2bw6hpenoe" path="res://Data/PlayerData.tres" id="2_1su67"]
+
+[node name="GameStateRoot" type="Node"]
+script = ExtResource("1_fx2sx")
+initial_player_data = ExtResource("2_1su67")

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="ItemData" load_steps=3 format=3 uid="uid://ef8vf75pse2r"]
+
+[ext_resource type="Script" uid="uid://cqmud5te6sah3" path="res://Scripts/data/ItemData.gd" id="1_hd225"]
+[ext_resource type="Texture2D" uid="uid://dy56y72eawuex" path="res://icon.svg" id="1_n7pb2"]
+
+[resource]
+script = ExtResource("1_hd225")
+id = &"ranamagon_hide"
+display_name = "Piel de Ranamagon"
+description = "TODO"
+sell_value = 10
+icon = ExtResource("1_n7pb2")
+metadata/_custom_type_script = "uid://cqmud5te6sah3"

@@ -1,0 +1,41 @@
+[gd_resource type="SpriteFrames" load_steps=5 format=3 uid="uid://dlu17wi4dn3up"]
+
+[ext_resource type="Texture2D" uid="uid://ddnjmwq7ad471" path="res://Sprites/Placeholders/PlayerAttack.tres" id="1_ydusb"]
+[ext_resource type="Texture2D" uid="uid://blme3jgociwi3" path="res://Sprites/Placeholders/PlayerDead.tres" id="2_dxw17"]
+[ext_resource type="Texture2D" uid="uid://880e3dtmqud" path="res://Sprites/Placeholders/PlayerHit.tres" id="3_4kp04"]
+[ext_resource type="Texture2D" uid="uid://cd2oswrgp78id" path="res://Sprites/Placeholders/PlayerIdle.tres" id="4_50gr1"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_ydusb")
+}],
+"loop": true,
+"name": &"attack",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_dxw17")
+}],
+"loop": true,
+"name": &"dead",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_4kp04")
+}],
+"loop": true,
+"name": &"hit",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_50gr1")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}]
